@@ -6,8 +6,11 @@ It is an early version made by a very small team, so expect rough edges.
 
 ## How to play
 1. Get `DhakaAfterDarkLauncher.exe` from the [latest release](https://github.com/zNoMaNz/dhaka-game/releases/latest).
-2. Start it, create an account and press **Install**. The game is a download of about 4.5 GB; later updates only fetch what changed.
-3. Windows may show "unknown publisher", because the launcher is not signed with a paid certificate. Click **More info**, then **Run anyway**.
+2. Open it. Windows may show "unknown publisher", because the launcher is not signed with a paid certificate. Click **More info**, then **Run anyway**.
+3. It installs itself, and from then on you find **Dhaka After Dark** in your Start menu and on your desktop. You no longer need the file you downloaded.
+4. Create an account and press **Install**. The game is a download of about 4.5 GB; later updates only fetch what changed.
+
+To remove the game, open **Installed apps** in the Windows settings and choose Dhaka After Dark. Your saved games in Documents stay.
 
 ## Playing with friends
 One of you presses **Esc**, then **Let friends join**, and sends the code to the others. They type it in the same menu and press **Join**. Everybody needs the same version and has to start the game from the launcher. The game goes on in the city of whoever gave the code, and ends for the others when that person leaves.
